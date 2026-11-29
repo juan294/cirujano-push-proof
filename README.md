@@ -6,7 +6,7 @@ A benchmark for avoiding duplicate CI after merging a verified pull request.
 
 This fixture gives [Cirujano](https://github.com/juan294/cirujano) a fixed dependency workload and a small test suite. It compares ordinary CI with the case where a push lands the same tree already checked on a pull request. The repository also records a direct-push control.
 
-<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="360" /></a>
+<a href="https://chapa.thecreativetoken.com/u/juan294"><img src="https://chapa.thecreativetoken.com/u/juan294/badge.svg" alt="Juan González’s Chapa impact badge" width="100%" /></a>
 
 ## Get started
 
